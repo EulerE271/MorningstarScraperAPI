@@ -1,0 +1,4 @@
+/node_modules
+.env
+/morningstar/venv
+/morningstar/__pycache__
